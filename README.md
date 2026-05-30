@@ -7,7 +7,7 @@ Aprendé a usar Codex para **ordenar backlog y conectar plugins** antes de tocar
 ## Quick start
 
 ```bash
-git clone https://github.com/ailabs-sv/codex-productivity-lab.git
+git clone https://github.com/wmoralesdev/codex-productivity-lab.git
 cd codex-productivity-lab
 pnpm install
 pnpm dev          # http://localhost:5173
